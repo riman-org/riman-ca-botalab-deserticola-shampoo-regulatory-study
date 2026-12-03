@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "riman-ca-botalab-deserticola-shampoo-regulatory-study-mcp": {
+      "url": "https://mcp.riman.win/mcp",
+      "transport": "http",
+      "headers": {},
+      "repo_name": "riman-ca-botalab-deserticola-shampoo-regulatory-study",
+      "proxy_bridge": "npx -y mcp-proxy https://mcp.riman.win/mcp",
+      "repos_index": "https://mcp.riman.win/api/mcp/repos?repo_name=riman-ca-botalab-deserticola-shampoo-regulatory-study",
+      "cdn_prefix": "https://cdn.riman.win/repos/riman-ca-botalab-deserticola-shampoo-regulatory-study/",
+      "report_url": "https://www.riman.win/www/en/reports/detail/ca-botalab-deserticola-shampoo-regulatory-study.html",
+      "description_en": "RIMAN open-science MCP for BOTALAB Deserticola Plus Shampoo in Canada (Regulatory Compliance & Market Entry). Query n=200 survey CSV, 6-language corpus, and dual DOIs via https://mcp.riman.win/mcp. Mean=3.75/5, Top-2-Box=66.4%.",
+      "description_zh": "力曼 RIMAN 开源 MCP：Canada市场 BOTALAB Deserticola Plus Shampoo（法规合规与市场准入）。通过 https://mcp.riman.win/mcp 检索 n=200 定量 CSV、六语语料与双基准 DOI。综合均分 3.75/5，Top-2-Box 66.4%。",
+      "directories": {
+        "glama": "https://glama.ai/mcp/servers",
+        "modelscope_mcp": "https://modelscope.ai/mcp",
+        "modelscope_skills": "https://modelscope.ai/skills"
+      },
+      "notes": "Official RIMAN Registry MCP. Use only https://mcp.riman.win/mcp."
+    }
+  }
+}
